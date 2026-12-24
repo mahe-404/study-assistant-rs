@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+members = ["crates/study-core", "crates/study-wasm", "crates/study-cli"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[profile.release]
+opt-level = "s"
+lto = true
+panic = "abort"
+codegen-units = 1
+strip = true

@@ -1,0 +1,11 @@
+[package]
+name = "study-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "刷课脚本的纯逻辑内核（Rust）：文本/答案解析、作息时段、日计数、抖动熔断、TTF cmap、MOOC 弹题匹配"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+regex = "1"

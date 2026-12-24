@@ -1,0 +1,13 @@
+[package]
+name = "study-wasm"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "刷课脚本内核的 WebAssembly 导出（裸 ABI，无 wasm-bindgen 依赖）"
+
+[lib]
+name = "study_core_wasm"
+crate-type = ["cdylib"]
+
+[dependencies]
+study-core = { path = "../study-core" }
